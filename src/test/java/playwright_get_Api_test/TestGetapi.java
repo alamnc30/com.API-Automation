@@ -1,6 +1,4 @@
 package playwright_get_Api_test;
-
-
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.microsoft.playwright.APIRequest;
@@ -11,11 +9,10 @@ import com.microsoft.playwright.options.RequestOptions;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
-
 import java.io.IOException;
 import java.util.Map;
 
-public class GetAPI {
+public class TestGetapi {
 
     Playwright playwright;
     APIRequest apiRequest;
